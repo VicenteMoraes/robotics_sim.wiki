@@ -4,7 +4,7 @@ Meus objetivos eram ter todo o ambiente de simulação pronto e equivalente ao q
 
 ## O que foi feito
 
-Resolvi os problemas com o Nav2 e consegui rodar na simulação. Também adicionei os sensores de bateria e a enfermeira para a simulação. Então em teoria temos todos os requisitos prontos.
+Resolvi os problemas com o Nav2 e consegui rodar na simulação. Também adicionei os sensores de bateria e a enfermeira. Então em teoria temos todos os requisitos prontos.
 
 ## O que falta a ser feito
 
